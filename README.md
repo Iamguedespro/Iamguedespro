@@ -11,7 +11,7 @@
 
 Desenvolvimento web, sistemas e soluções digitais para desafios reais.
 
-**[Portfólio](https://portifolio-guedes.pages.dev/)** &nbsp;&nbsp; **[Instagram](https://www.instagram.com/gdev.lab/)**
+**[Portfólio](https://portifolio-guedes.pages.dev/)** &nbsp;&nbsp; **[Instagram](https://www.instagram.com/guedeslogic/)**
 
 </div>
 
