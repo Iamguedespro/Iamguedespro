@@ -51,32 +51,44 @@ Meu objetivo é unir **desenvolvimento, usabilidade e visão prática de negóci
 
 ### <img src="https://img.shields.io/badge/03-PROJETOS_EM_DESTAQUE-B8FF69?style=flat-square&labelColor=242837&color=242837" alt="03 / Projetos em destaque" />
 
+**Projetos selecionados / Selected projects** — estudos de caso públicos, organizados por área. Os repositórios de demonstração não distribuem código-fonte nem dados privados.
+
+#### Desenvolvimento, automação e IA / Software, automation & AI
+
+<a href="https://github.com/Iamguedespro/neurovault-showcase"><img src="https://raw.githubusercontent.com/Iamguedespro/neurovault-showcase/main/assets/cover.webp" width="100%" alt="NeuroVault — visualização 3D de conhecimento com conteúdo fictício" /></a>
+
+**[NeuroVault](https://github.com/Iamguedespro/neurovault-showcase)** — cofre pessoal de conhecimento, visualização 3D, sincronização privada e integração com assistentes via MCP. / Personal knowledge management, 3D visualization and AI assistant integration.
+
+<code>React</code> <code>TypeScript</code> <code>Three.js</code> <code>Supabase</code> <code>MCP</code>
+
+#### Desenvolvimento web comercial / Client web development
+
+<a href="https://github.com/Iamguedespro/costaleite-showcase"><img src="https://raw.githubusercontent.com/Iamguedespro/costaleite-showcase/main/assets/home.jpg" width="100%" alt="Site institucional Costa Leite — página inicial publicada" /></a>
+
+**[Costa Leite Advocacia](https://github.com/Iamguedespro/costaleite-showcase)** — site institucional responsivo, blog e publicação editorial automatizada. / Responsive institutional website and automated editorial publishing.
+
+<code>Next.js</code> <code>TypeScript</code> <code>Decap CMS</code> <code>Cloudflare</code>
+
+#### Sistemas, dados e pesquisa / Systems, data & research
+
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://portifolio-guedes.pages.dev/projetos/lg-humanas">
-        <img src="https://portifolio-guedes.pages.dev/images/lg-humanas-showcase.webp" width="100%" alt="Mockup ilustrativo do sistema de avaliação LG Humanas" />
-      </a>
-      <h3>LG Humanas</h3>
-      <p><strong>Sistema de avaliação de desempenho</strong></p>
-      <p>Aplicação corporativa com diferentes perfis de acesso, avaliações, painéis administrativos, acompanhamento de PDI e exportação de dados.</p>
-      <p><code>React</code> <code>TypeScript</code> <code>Cloudflare Workers</code> <code>D1</code></p>
-      <a href="https://portifolio-guedes.pages.dev/projetos/lg-humanas"><strong>Explorar estudo de caso ↗</strong></a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://portifolio-guedes.pages.dev/projetos/stresscare">
-        <img src="https://portifolio-guedes.pages.dev/images/stresscare-showcase.webp" width="100%" alt="Mockup ilustrativo da plataforma StressCare" />
-      </a>
-      <h3>StressCare</h3>
-      <p><strong>Plataforma interativa de saúde</strong></p>
-      <p>Experiência de autoavaliação com coleta anônima, validação de respostas e ambiente administrativo para acompanhamento dos registros.</p>
-      <p><code>React</code> <code>TypeScript</code> <code>Firebase</code> <code>Firestore</code></p>
-      <a href="https://portifolio-guedes.pages.dev/projetos/stresscare"><strong>Explorar estudo de caso ↗</strong></a>
-    </td>
-  </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Iamguedespro/stresscare-showcase"><img src="https://raw.githubusercontent.com/Iamguedespro/stresscare-showcase/main/assets/home.jpg" width="100%" alt="StressCare — interface educativa real" /></a>
+<h3><a href="https://github.com/Iamguedespro/stresscare-showcase">StressCare</a></h3>
+<p>Plataforma de apoio acadêmico com questionário educativo e painel de dados. / Educational platform with questionnaire and research dashboard.</p>
+<code>React</code> <code>TypeScript</code> <code>Firebase</code>
+</td>
+<td width="50%" valign="top">
+<a href="https://portifolio-guedes.pages.dev/projetos/lg-humanas"><img src="https://portifolio-guedes.pages.dev/images/lg-humanas-showcase.webp" width="100%" alt="Mockup ilustrativo do sistema LG Humanas" /></a>
+<h3><a href="https://portifolio-guedes.pages.dev/projetos/lg-humanas">LG Humanas</a></h3>
+<p>Sistema de avaliação de desempenho, PDI e gestão de resultados. / Corporate performance review system.</p>
+<code>React</code> <code>TypeScript</code> <code>Cloudflare D1</code>
+</td>
+</tr>
 </table>
 
-<sub>Os previews acima são mockups ilustrativos, sem dados operacionais ou informações pessoais de terceiros.</sub>
+<sub>Capturas de demonstração do NeuroVault usam dados fictícios; StressCare não exibe respostas reais. LG Humanas é um mockup ilustrativo.</sub>
 
 ### <img src="https://img.shields.io/badge/04-LABS-B8FF69?style=flat-square&labelColor=242837&color=242837" alt="04 / Labs" />
 
@@ -108,7 +120,7 @@ Hi! I'm **Gabriel Guedes**, creator of **GDEV.LAB**, an **8th-semester Informati
 
 I've been working in IT at **DZSET Transportes since 2025**, supporting technical operations, connectivity, infrastructure, and users across different locations. I also build web applications and digital solutions, bringing together **development, usability, and practical business insight**.
 
-My featured projects are **LG Humanas**, a corporate performance-review system, and **StressCare**, an interactive health self-assessment platform. They demonstrate skills I can apply well beyond these industries.
+My selected projects include [NeuroVault](https://github.com/Iamguedespro/neurovault-showcase), a private 3D knowledge workspace with AI assistant integration; [Costa Leite Advocacia](https://github.com/Iamguedespro/costaleite-showcase), a client website with automated publishing; [StressCare](https://github.com/Iamguedespro/stresscare-showcase), an educational research platform; and **LG Humanas**, a corporate performance-review system. These case studies demonstrate skills in software development, automation, user experience and data workflows.
 
 In **Labs**, I explore new interfaces and interactions through original projects. **[AIRDECK](https://portifolio-guedes.pages.dev/labs/airdeck/)**, currently under development, explores gesture-controlled presentations using a camera or webcam.
 
