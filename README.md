@@ -19,9 +19,9 @@ Desenvolvimento web, sistemas e soluções digitais para desafios reais.
 
 ### Sobre mim
 
-Olá! Sou **Gabriel Guedes**, criador da **Guedes Logic** (antes GDEV.LAB), estudante de **Sistemas de Informação (8º semestre)** e profissional de **Tecnologia da Informação** na Bahia, Brasil. 🇧🇷
+Olá! Sou **Gabriel Guedes**, criador da **Guedes Logic** (antes GDEV.LAB), estudante de **Sistemas de Informação** na UNEX/UniFTC (graduação em andamento) e profissional de **Tecnologia da Informação** na Bahia, Brasil. 🇧🇷
 
-Atuo na área de TI da **DZSET Transportes desde 2025**, trabalhando com suporte técnico, infraestrutura, conectividade e atendimento às necessidades de diferentes unidades. Em paralelo, desenvolvo aplicações e interfaces web que transformam processos e ideias em soluções digitais.
+Atuo na área de TI da **DZSET Transporte desde 2025**, trabalhando com suporte técnico, infraestrutura, conectividade e atendimento às necessidades de diferentes unidades. Em paralelo, desenvolvo aplicações e interfaces web que transformam processos e ideias em soluções digitais.
 
 Meu objetivo é unir **desenvolvimento, usabilidade e visão prática de negócio** para criar experiências intuitivas, organizadas e úteis — independentemente do setor.
 
@@ -110,9 +110,9 @@ Acredito que a tecnologia deve simplificar rotinas e gerar valor. Por isso, meu 
 <summary><strong>🌍 Read this introduction in English</strong></summary>
 <br />
 
-Hi! I'm **Gabriel Guedes**, creator of **Guedes Logic** (formerly GDEV.LAB), an **8th-semester Information Systems student** and an **IT professional** based in Bahia, Brazil.
+Hi! I'm **Gabriel Guedes**, creator of **Guedes Logic** (formerly GDEV.LAB), an **Information Systems student** at UNEX/UniFTC (degree in progress) and an **IT professional** based in Bahia, Brazil.
 
-I've been working in IT at **DZSET Transportes since 2025**, supporting technical operations, connectivity, infrastructure, and users across different locations. I also build web applications and digital solutions, bringing together **development, usability, and practical business insight**.
+I've been working in IT at **DZSET Transporte since 2025**, supporting technical operations, connectivity, infrastructure, and users across different locations. I also build web applications and digital solutions, bringing together **development, usability, and practical business insight**.
 
 My selected projects include [NeuroVault](https://github.com/Iamguedespro/neurovault-showcase), a private 3D knowledge workspace with AI assistant integration; [Costa Leite Advocacia](https://github.com/Iamguedespro/costaleite-showcase), a client website with automated publishing; [StressCare](https://github.com/Iamguedespro/stresscare-showcase), an educational research platform; and **LG Humanas**, a corporate performance-review system. These case studies demonstrate skills in software development, automation, user experience and data workflows.
 
